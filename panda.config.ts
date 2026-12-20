@@ -31,7 +31,7 @@ export default defineConfig({
           bg: { value: 'var(--bg)' },
           // 他は CSS ファイルから直接参照していないので Panda の token として直書き。
           // Panda が tokens layer で `--colors-X: <hex>` を生成し、css() からのみ参照される。
-          textMuted: { value: '#8b8ba7' },
+          textMuted: { value: '#a3a3bd' },
           surface: { value: '#17181f' },
           border: { value: '#2a2a3c' },
           accent: { value: '#c084fc' },

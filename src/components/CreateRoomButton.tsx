@@ -88,7 +88,7 @@ export function CreateRoomButton({ onCreated }: Props) {
         >
           {loading ? '作成中…' : 'ルームを作成'}
         </button>
-        {error && <p className={css({ color: '#e53935', fontSize: 'sm' })}>{error}</p>}
+        {error && <p className={css({ color: '#f87171', fontSize: 'sm' })}>{error}</p>}
       </Modal>
     </>
   );
